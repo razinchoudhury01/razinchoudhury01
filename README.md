@@ -1,16 +1,15 @@
-## Hi there 👋
+# Razin Mujtahid Choudhury
 
-<!--
-**razinchoudhury01/razinchoudhury01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering BSc student at Boğaziçi University (Thermal Systems), Türkiye Scholarships (YTB) recipient.  
+Interested in thermal-fluid systems, energy systems, and mechatronics prototyping.
 
-Here are some ideas to get you started:
+## Featured Projects
+- **Design of Thermal Systems research paper:** TiO₂/epoxy nanocomposite coatings (radiative behavior; parametric study)
+- **Mechatronics team project:** camera-based line follower robot (Raspberry Pi Pico 2 + OV7670 + L298N, PWM control)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+MATLAB • Python • SOLIDWORKS • Technical Writing • Prototyping
+
+## Links
+- LinkedIn: https://www.linkedin.com/in/razin-choudhury-9365393a4/
+- Portfolio: https://drive.google.com/drive/folders/1Q3WN1xIdWwu1Sxde161piHANJT5ZmtSx?usp=drive_link
