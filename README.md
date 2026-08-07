@@ -21,7 +21,7 @@ Developed a thermal–economic maintenance optimization framework for a counterf
 
 ---
 
-### Production Efficiency & Cost Optimization Dashboard
+### [Production Efficiency & Cost Optimization Dashboard](https://github.com/razinchoudhury01/production-efficiency-cost-optimization-dashboard)
 
 Developed an Excel and Power BI manufacturing-performance analysis using 1,656 production records across multiple production lines, shifts, and products.
 
@@ -33,8 +33,20 @@ Developed an Excel and Power BI manufacturing-performance analysis using 1,656 p
 
 **Tools:** Excel, Power BI, data analysis, KPI development
 
-<!-- Replace the link below with the GitHub repository URL for this project -->
-[View Project Repository](PASTE_PROJECT_1_GITHUB_URL_HERE)
+---
+
+### [AI-Assisted Waste Sorting System — In Progress](https://github.com/razinchoudhury01/ai-assisted-waste-sorter)
+
+Developing an automated waste-sorting system combining mechanical design, sensing, embedded control, and AI-assisted waste identification.
+
+Current work includes:
+
+- SolidWorks mechanical design and system architecture
+- Waste-routing and sorting-mechanism development
+- Repository documentation and project organization
+- Preparation for physical construction and system integration
+
+The project is currently under development, with the physical build, control integration, and waste-classification system forming the next stage.
 
 ---
 
